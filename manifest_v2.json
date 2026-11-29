@@ -1,0 +1,59 @@
+{
+  "item": {
+    "id": "com.application.poem.demo",
+    "restype": "quick_app",
+    "name": "腕上古诗书",
+    "description": "腕上古诗书 —— 装在手腕上的古诗文阅读器\n其实这玩意有点卡，但我已经尽力了\n收录初高中必背古诗文 196 篇，全文、译文、赏析、注释一本齐全。\n\n 📖 内容：诗、词、文全覆盖，译文赏析逐篇配齐，51 篇附注释 \n 🔍 检索：拼音打字搜标题，也能直接搜正文里的句子，打一个字就能找到\n ⚙️ 阅读：字号四档、亮度四档可调，白天黑夜两套主题（黑色省电 / 浅色插画）\n ⭐ 收藏：喜欢的随时星标，打开还能接着上次读 📴 离线：纯本地运行，无内购，一次安装永久免费\n\n支持小米 Watch S3 / S4、手环 9 Pro / 10 Pro、红米手表 5 等机型",
+    "preview": [
+      "media/Vela_Virtual_Device-2026-11-29-19-42-42.png",
+      "media/Vela_Virtual_Device-2026-11-29-19-43-00.png",
+      "media/Vela_Virtual_Device-2026-11-29-19-43-07.png",
+      "media/Vela_Virtual_Device-2026-11-29-19-43-46.png",
+      "media/Vela_Virtual_Device-2026-11-29-19-44-21.png",
+      "media/Vela_Virtual_Device-2026-11-29-19-44-30.png",
+      "media/Vela_Virtual_Device-2026-11-29-19-46-02.png"
+    ],
+    "icon": "media/57112c7f57d784797ecb32317d114d0a.png",
+    "cover": "media/腕上古诗书_封面_1200x800.png",
+    "author": [
+      {
+        "name": "kozin",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "3.2.12",
+      "file_name": "downloads/腕上古诗书_v3.2.12_9Pro显示更多与教程补全.rpk",
+      "versionCode": 52
+    },
+    "xmb10p": {
+      "version": "3.2.12",
+      "file_name": "downloads/腕上古诗书_v3.2.12_9Pro显示更多与教程补全.rpk",
+      "versionCode": 52
+    },
+    "xmrw5xring": {
+      "version": "3.2.12",
+      "file_name": "downloads/腕上古诗书_v3.2.12_9Pro显示更多与教程补全.rpk",
+      "versionCode": 52
+    },
+    "xmb9p": {
+      "version": "3.2.12",
+      "file_name": "downloads/腕上古诗书_v3.2.12_9Pro显示更多与教程补全.rpk",
+      "versionCode": 52
+    },
+    "xmws3": {
+      "version": "3.2.12",
+      "file_name": "downloads/腕上古诗书_v3.2.12_9Pro显示更多与教程补全.rpk",
+      "versionCode": 52
+    },
+    "xmws4": {
+      "version": "3.2.12",
+      "file_name": "downloads/腕上古诗书_v3.2.12_9Pro显示更多与教程补全.rpk",
+      "versionCode": 52
+    }
+  },
+  "ext": {}
+}
