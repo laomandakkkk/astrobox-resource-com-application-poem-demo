@@ -3,18 +3,19 @@
     "id": "com.application.poem.demo",
     "restype": "quick_app",
     "name": "腕上古诗书",
-    "description": "腕上古诗书 —— 装在手腕上的古诗文阅读器\n其实这玩意有点卡，但我已经尽力了\n收录初高中必背古诗文 196 篇，全文、译文、赏析、注释一本齐全。\n\n 📖 内容：诗、词、文全覆盖，译文赏析逐篇配齐，51 篇附注释 \n 🔍 检索：拼音打字搜标题，也能直接搜正文里的句子，打一个字就能找到\n ⚙️ 阅读：字号四档、亮度四档可调，白天黑夜两套主题（黑色省电 / 浅色插画）\n ⭐ 收藏：喜欢的随时星标，打开还能接着上次读 📴 离线：纯本地运行，无内购，一次安装永久免费\n\n支持小米 Watch S3 / S4、手环 9 Pro / 10 Pro、红米手表 5 等机型",
+    "description": "腕上古诗书 —— 戴在手腕上的古诗文阅读器\n\n初高中必背古诗文 212 篇，全文、译文、赏析、注释一本齐全，离线可用。\n\n· 检索：拼音打字搜标题，也能搜正文句子，打一个字就能找到 · 阅读：原文 / 译文 / 赏析 / 注释四个标签逐篇配齐；字号四档、亮度四档 · 主题：黑灯瞎火、雨过天青、草长莺飞、丹青印社四套配色随心境切换 · 收藏：读到喜欢的随手星标，下次打开接着上次读 · 轻量：纯本地运行，无联网、无广告、无内购，一次安装永久免费\n\n支持 Watch S3/S4、手环 9 Pro/10 Pro、红米手表 5 等机型。 首次打开请选择你的机型，之后自动记忆，可在「关于」页随时更改。",
     "preview": [
-      "media/Vela_Virtual_Device-2026-11-29-19-42-42.png",
-      "media/Vela_Virtual_Device-2026-11-29-19-43-00.png",
-      "media/Vela_Virtual_Device-2026-11-29-19-43-07.png",
-      "media/Vela_Virtual_Device-2026-11-29-19-43-46.png",
-      "media/Vela_Virtual_Device-2026-11-29-19-44-21.png",
-      "media/Vela_Virtual_Device-2026-11-29-19-44-30.png",
-      "media/Vela_Virtual_Device-2026-11-29-19-46-02.png"
+      "media/2235ff65dc533b538035b4935deac956.png",
+      "media/affa8b3228a837d35e6ba15c77a6dd9b.png",
+      "media/da78082601d6dfa6b548114f04467e1d.png",
+      "media/68ee7a7d6b8e8b9008140b3735b53063.png",
+      "media/092cb66a8d590497d80eedee24eee82f.png",
+      "media/c0f617aa49497e173e65604be87e9889.png",
+      "media/db7950d44f03378069f7dc3d28921493.png",
+      "media/5a22ec2e6047dd8d21f65cf1c3eb1afa.png"
     ],
-    "icon": "media/57112c7f57d784797ecb32317d114d0a.png",
-    "cover": "media/腕上古诗书_封面_1200x800.png",
+    "icon": "media/icon_144x144.png",
+    "cover": "media/cover_1200x800.png",
     "author": [
       {
         "name": "kozin",
@@ -25,34 +26,34 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "3.2.18",
-      "file_name": "downloads/腕上古诗书_v3.2.18_红米5译文赏析铺满修复.rpk",
-      "versionCode": 58
-    },
-    "xmb10p": {
-      "version": "3.2.18",
-      "file_name": "downloads/腕上古诗书_v3.2.18_红米5译文赏析铺满修复.rpk",
-      "versionCode": 58
+      "version": "3.2.5",
+      "file_name": "downloads/腕上古诗书_v3.2.5_正式版.rpk",
+      "versionCode": 92
     },
     "xmrw5xring": {
-      "version": "3.2.18",
-      "file_name": "downloads/腕上古诗书_v3.2.18_红米5译文赏析铺满修复.rpk",
-      "versionCode": 58
+      "version": "3.2.5",
+      "file_name": "downloads/腕上古诗书_v3.2.5_正式版.rpk",
+      "versionCode": 92
+    },
+    "xmb10p": {
+      "version": "3.2.5",
+      "file_name": "downloads/腕上古诗书_v3.2.5_正式版.rpk",
+      "versionCode": 92
     },
     "xmb9p": {
-      "version": "3.2.18",
-      "file_name": "downloads/腕上古诗书_v3.2.18_红米5译文赏析铺满修复.rpk",
-      "versionCode": 58
+      "version": "3.2.5",
+      "file_name": "downloads/腕上古诗书_v3.2.5_正式版.rpk",
+      "versionCode": 92
     },
     "xmws3": {
-      "version": "3.2.18",
-      "file_name": "downloads/腕上古诗书_v3.2.18_红米5译文赏析铺满修复.rpk",
-      "versionCode": 58
+      "version": "3.2.5",
+      "file_name": "downloads/腕上古诗书_v3.2.5_正式版.rpk",
+      "versionCode": 92
     },
     "xmws4": {
-      "version": "3.2.18",
-      "file_name": "downloads/腕上古诗书_v3.2.18_红米5译文赏析铺满修复.rpk",
-      "versionCode": 58
+      "version": "3.2.5",
+      "file_name": "downloads/腕上古诗书_v3.2.5_正式版.rpk",
+      "versionCode": 92
     }
   },
   "ext": {}
